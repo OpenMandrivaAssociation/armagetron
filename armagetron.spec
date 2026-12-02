@@ -3,10 +3,10 @@
 Summary:	Armagetron Advanced, another 3d lightcycle game using OpenGL
 Name:		armagetron
 Version:	0.2.9.3.1
-Release:	1
+Release:	2
 License:	GPL
 Group:		Games/Arcade
-URL:		https://armagetronad.net/
+URL:		https://armagetronad.org/
 Source: 	https://github.com/armagetronad/armagetronad/releases/download/v%{version}/armagetronad-%{version}.tbz
 Source1:	%{name}-png.tar.bz2
 BuildRequires:	autoconf
